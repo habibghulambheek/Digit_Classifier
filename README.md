@@ -4,12 +4,6 @@ A convolutional neural network that recognizes handwritten digits, trained on th
 
 **Live Demo → [Try it on Hugging Face Spaces](https://huggingface.co/spaces/HabibGhulamBheek/digit-classifier)**
 
-![Python](https://img.shields.io/badge/Python-3.11-blue?style=flat-square)
-![PyTorch](https://img.shields.io/badge/PyTorch-2.x-EE4C2C?style=flat-square)
-![FastAPI](https://img.shields.io/badge/FastAPI-0.135-009688?style=flat-square)
-![Accuracy](https://img.shields.io/badge/Test%20Accuracy-98%2B%25-brightgreen?style=flat-square)
-![Comet ML](https://img.shields.io/badge/Tracked%20with-Comet%20ML-blueviolet?style=flat-square)
-
 ---
 
 ## Overview
@@ -180,5 +174,9 @@ Key details:
 
 **Habib Ghulam Bheek**  
 BS Computer Science — PUCIT (Punjab University College of Information Technology)  
-[Comet](https://www.comet.com/habib-ghulam-bheek-habib/digit-classifier-cnn/view/new/panels)
+
+[Comet FNN](https://www.comet.com/habib-ghulam-bheek-habib/digit-classifier/view/new/panels)
+
+[Comet CNN](https://www.comet.com/habib-ghulam-bheek-habib/digit-classifier-cnn/view/new/panels)
+
 [GitHub](https://github.com/habibghulambheek)
