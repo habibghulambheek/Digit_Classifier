@@ -2,7 +2,7 @@
 
 A convolutional neural network that recognizes handwritten digits, trained on the MNIST dataset and served through a full-stack web application. Two architectures were built and compared — a fully connected baseline and a custom CNN.
 
-**Live Demo → [Try it on Hugging Face Spaces](https://huggingface.co/spaces/YOUR_USERNAME/digit-classifier)**
+**Live Demo → [Try it on Hugging Face Spaces](https://huggingface.co/spaces/HabibGhulamBheek/digit-classifier)**
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue?style=flat-square)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.x-EE4C2C?style=flat-square)
