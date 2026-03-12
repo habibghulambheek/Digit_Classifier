@@ -175,8 +175,5 @@ Key details:
 **Habib Ghulam Bheek**  
 BS Computer Science — PUCIT (Punjab University College of Information Technology)  
 
-[Comet FNN](https://www.comet.com/habib-ghulam-bheek-habib/digit-classifier/view/new/panels)
-
+[Comet FNN](https://www.comet.com/habib-ghulam-bheek-habib/digit-classifier/view/new/panels),
 [Comet CNN](https://www.comet.com/habib-ghulam-bheek-habib/digit-classifier-cnn/view/new/panels)
-
-[GitHub](https://github.com/habibghulambheek)
