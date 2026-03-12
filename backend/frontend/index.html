@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digit Classifier</title>
+  <link rel="icon" type="image/x-icon" href="icon/icon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <div class="noise"></div>
+  <div class="app">
+
+    <header>
+      <div class="logo">
+        <span class="bracket">[</span>DIGIT<span class="dot">.</span>AI<span class="bracket">]</span>
+      </div>
+      <p class="subtitle">CNN · handwritten digit recognition</p>
+    </header>
+
+    <main>
+
+      <!-- Left: Canvas -->
+      <div class="panel" id="canvasPanel">
+        <span class="panel-tag">INPUT</span>
+
+        <div class="canvas-wrap">
+          <canvas id="drawCanvas" width="280" height="280"></canvas>
+        </div>
+
+        <div class="toolbar">
+          <div class="brush-row">
+            <label class="mono-label">BRUSH</label>
+            <input type="range" id="brushSize" min="8" max="32" value="18">
+            <span class="mono-label" id="brushVal">18</span>
+          </div>
+          <div class="btn-row">
+            <button class="btn ghost" id="undoBtn">↩ UNDO</button>
+            <button class="btn danger" id="clearBtn">✕ CLEAR</button>
+            <button class="btn primary" id="predictBtn">PREDICT →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Result -->
+      <div class="panel" id="resultPanel">
+        <span class="panel-tag">OUTPUT</span>
+
+        <div class="digit-display">
+          <div class="big-digit" id="predictedDigit">?</div>
+          <div class="conf-row">
+            <span class="mono-label">CONFIDENCE</span>
+            <span class="conf-val" id="confVal">—</span>
+          </div>
+          <p class="status" id="statusMsg">Draw a digit and press predict</p>
+        </div>
+
+        <div class="prob-section">
+          <span class="mono-label">CLASS PROBABILITIES</span>
+          <div class="prob-list" id="probList"></div>
+        </div>
+
+      </div>
+    </main>
+
+    <footer>CNN · PyTorch · FastAPI · HuggingFace Spaces</footer>
+
+  </div>
+  <script src="js/app.js"></script>
+</body>
+
+</html>
